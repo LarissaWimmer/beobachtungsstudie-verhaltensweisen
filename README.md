@@ -53,5 +53,5 @@ Die Datenbasis ist maschinenlesbar im JSON-Format aufgebaut und lässt sich dire
 ## Status
 * **Version:** 1.0-GITHUB-SAFE
 * **Lizenz / Nutzung:** Privates Forschungs- und Buchprojekt. Alle Rechte vorbehalten.
-* {
+  
   
