@@ -1,4 +1,4 @@
-# beobachtungsstudie-verhaltensweisen
+# Beobachtungsstudie-Verhaltensweisen
 Systematische Verhaltensbeobachtungen, Kommunikationsmuster und zwischenmenschliche Dynamiken. Eine strukturierte, anonymisierte JSON-Datenbank zur Untersuchung von Worten vs. Taten, Konfliktstrategien und Vorhersage-Abgleichen (persönliche Arbeitshypothesen, keine Diagnosen).
 # Muster der Fassade
 **Systematische Verhaltensbeobachtungen, Kommunikationsmuster und zwischenmenschliche Dynamiken**
@@ -53,3 +53,5 @@ Die Datenbasis ist maschinenlesbar im JSON-Format aufgebaut und lässt sich dire
 ## Status
 * **Version:** 1.0-GITHUB-SAFE
 * **Lizenz / Nutzung:** Privates Forschungs- und Buchprojekt. Alle Rechte vorbehalten.
+* {
+  
